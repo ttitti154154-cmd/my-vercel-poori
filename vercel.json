@@ -1,0 +1,8 @@
+{
+  "version": 2,
+  "name": "my-vercel-poori",
+  "rewrites": [
+    { "source": "/(.*)", "destination": "/api/index" }
+  ],
+  "trailingSlash": false
+}
